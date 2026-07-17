@@ -1,0 +1,80 @@
+NOTE: Jenner v1.5.37 (build v1.5.37+886f95a5f1.20260717T051227Z.x86_64-unknown-linux-gnu)
+
+NOTE: Option OBS changed to 100.
+NOTE: Option MSGLEVEL changed to I.
+NOTE: DATA mt
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: Read 2 rows from DATALINES.
+NOTE: Wrote mt (2 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA taxco11
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote taxco11 (5 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA taxco12
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote taxco12 (4 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table n2_11 created.
+NOTE: Table n2_12 created.
+NOTE: PROC SQL statement used.
+NOTE: DATA n2
+
+
+NOTE: Read 1 rows from n2_11.
+NOTE: Read 2 rows from n2_12.
+NOTE: Wrote n2 (2 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table pm11 created.
+NOTE: Table pm12 created.
+NOTE: PROC SQL statement used.
+NOTE: DATA pm
+
+
+NOTE: Read 1 rows from pm11.
+NOTE: Read 2 rows from pm12.
+NOTE: Wrote pm (2 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA hybrid
+
+NOTE: MERGE statement used without BY variables. Performing positional merge (row 1 with row 1, etc.).
+NOTE: DATA hybrid
+
+NOTE: MERGE statement used without BY variables. Performing positional merge (row 1 with row 1, etc.).
+NOTE: PROC TRANSPOSE data=hybrid
+
+NOTE: Created 1 rows.
+NOTE: Output written to /tmp/work/r_21127a9e70294d96b51311ca7748f84f/work/50c90755-ef08-485d-bd84-b6c0722206fd/hybridtx.avro.
+NOTE: DATA hybridtx
+
+
+NOTE: Read 1 rows from hybridtx.
+NOTE: Wrote hybridtx (1 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=hybridtx
+
+NOTE: PROC PRINT completed: 1 observations printed, 2 variables

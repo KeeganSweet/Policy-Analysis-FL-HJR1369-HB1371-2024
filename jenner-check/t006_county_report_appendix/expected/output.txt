@@ -1,0 +1,7 @@
+^S={font_face='Times New Roman' font_size=14pt font_weight=bold font_style=roman color=black}
+Appendix E: County Homeowner Statistics
+
+County                Estimated Homeowners  Total Homestead Exemptions  Estimated Homeowners 64y.o.<  Sr. Homeowner Ratio  Adjusted Exemption Take-Up Rate
+Alachua                             108000                       42000                         31000                 0.29                             0.87
+Baker                                 6200                        2100                          1900                 0.31                             0.91
+Bay                                  78500                       29800                         24100                 0.31                             0.89

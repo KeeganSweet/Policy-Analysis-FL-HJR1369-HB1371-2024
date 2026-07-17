@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-07-17T12:20:00Z",
+  "_captured_run_id": "r_67736039294b4116ad9248e7cd3c114d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote agerace (20 rows, 6 columns).",
+    "NOTE: Wrote agerace (17 rows, 6 columns).",
+    "NOTE: Wrote stats (1 rows, 8 columns).",
+    "NOTE: PROC PRINT completed: 1 observations printed, 8 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,71 @@
+NOTE: Jenner v1.5.37 (build v1.5.37+886f95a5f1.20260717T051227Z.x86_64-unknown-linux-gnu)
+
+NOTE: Option OBS changed to 100.
+NOTE: Option MSGLEVEL changed to I.
+NOTE: DATA agerace
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote agerace (20 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CONTENTS data=agerace
+
+NOTE: PROC CONTENTS: data=agerace obs=20 vars=6 (NOPRINT)
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+NOTE: DATA agerace
+
+
+NOTE: Read 20 rows from agerace.
+NOTE: Wrote agerace (17 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Macro variable YWO = 105
+NOTE: Macro variable WO = 1462
+NOTE: Macro variable YW = 192
+NOTE: Macro variable YBO = 60
+NOTE: Macro variable YB = 60
+NOTE: Macro variable BO = 300
+NOTE: Macro variable YLO = 90
+NOTE: Macro variable YL = 90
+NOTE: Macro variable LO = 205
+NOTE: Macro variable YAO = 55
+NOTE: Macro variable YA = 115
+NOTE: Macro variable AO = 250
+NOTE: Macro variable OWO = 1357
+NOTE: Macro variable OW = 1357
+NOTE: Macro variable OBO = 240
+NOTE: Macro variable OB = 315
+NOTE: Macro variable OLO = 115
+NOTE: Macro variable OL = 200
+NOTE: Macro variable OAO = 195
+NOTE: Macro variable OA = 195
+NOTE: PROC SQL statement used.
+NOTE: DATA stats
+
+
+NOTE: Wrote stats (1 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=stats
+
+NOTE: PROC PRINT completed: 1 observations printed, 8 variables

@@ -1,0 +1,92 @@
+NOTE: Jenner v1.5.37 (build v1.5.37+886f95a5f1.20260717T051227Z.x86_64-unknown-linux-gnu)
+
+NOTE: Option OBS changed to 100.
+NOTE: Option MSGLEVEL changed to I.
+NOTE: DATA mill
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: Read 3 rows from DATALINES.
+NOTE: Wrote mill (3 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA taxco11
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote taxco11 (4 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA taxco12
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: Read 3 rows from DATALINES.
+NOTE: Wrote taxco12 (3 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA taxco13
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote taxco13 (5 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table corev11 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table corev12 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table corev13 created.
+NOTE: PROC SQL statement used.
+NOTE: DATA rev24co
+
+
+NOTE: Read 1 rows from corev11.
+NOTE: Read 2 rows from corev12.
+NOTE: Read 3 rows from corev13.
+NOTE: Wrote rev24co (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table rtotal11 created.
+NOTE: Table rtotal12 created.
+NOTE: Table rtotal13 created.
+NOTE: PROC SQL statement used.
+NOTE: DATA rlevyxlsx
+
+
+NOTE: Read 1 rows from rtotal11.
+NOTE: Read 2 rows from rtotal12.
+NOTE: Read 3 rows from rtotal13.
+NOTE: Wrote rlevyxlsx (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA rev_loss
+
+NOTE: MERGE statement used without BY variables. Performing positional merge (row 1 with row 1, etc.).
+NOTE: DATA rev_loss
+
+
+NOTE: Read 3 rows from rev_loss.
+NOTE: Wrote rev_loss (3 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=rev_loss
+
+NOTE: PROC PRINT completed: 3 observations printed, 4 variables

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_acs_ownership_by_race_age",
+  "source_file": "FL HJR1369 2024 Policy Analysis.sas",
+  "source_blob_sha": "cc40cccfc9aecf21fd6926853ccfedc4af89b6a4",
+  "source_commit": "402f35999e59e10b540975413610f3806ce0a790",
+  "notes": "Section III (Demographic Statistics): filters an ACS/IPUMS agerace extract to FL adults, then computes own-vs-rent ratios by race/ethnicity and age-30 cutoff via 20 PROC SQL INTO :macrovar selects. Original read libname acs.agerace; this bundle inlines a 20-row mock IPUMS-shaped sample via DATALINES with the same six columns (statefip, age, ownershp, hispan, race, perwt) sized so every macro-variable ratio has a non-zero denominator. Final ODS EXCEL export dropped (no writable output path here); PROC PRINT of the ratio table added in its place so the run has visible output."
+}

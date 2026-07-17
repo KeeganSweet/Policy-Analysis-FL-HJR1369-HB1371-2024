@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_county_revenue_loss",
+  "source_file": "FL HJR1369 2024 Policy Analysis.sas",
+  "source_blob_sha": "cc40cccfc9aecf21fd6926853ccfedc4af89b6a4",
+  "source_commit": "402f35999e59e10b540975413610f3806ce0a790",
+  "notes": "Section II (Primary Analytical Framework): the %revtotals macro, kept verbatim, computes per-county property tax revenue by joining parcel taxable values against county millage rates with a %do co=11 %to 77; range loop (scaled here to 3 mock counties, 11-13). Original read taxco._&co (FDOR tax-roll extract) and mill (imported from MillRatesSAS.xlsx) via libnames; this bundle inlines small mock parcel tables (taxco11/12/13) and a matching mill table with the same columns (co_no, tv_nsd, tv_sd / county, millrate, s_millrate). The source's %rlevy macro (revenue under an expanded real-property exemption) is reproduced with the same $100k-exemption-then-apply-millage framing, expressed as a per-parcel MAX(value-100000,0) floor instead of the source's row-level HAVING filter, so the loss calc (rloss = post-exemption levy - current revenue) still reflects the same policy question."
+}

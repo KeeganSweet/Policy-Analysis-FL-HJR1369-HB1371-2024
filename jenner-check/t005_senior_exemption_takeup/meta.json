@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_senior_exemption_takeup",
+  "source_file": "FL HJR1369 2024 Policy Analysis.sas",
+  "source_blob_sha": "cc40cccfc9aecf21fd6926853ccfedc4af89b6a4",
+  "source_commit": "402f35999e59e10b540975413610f3806ce0a790",
+  "notes": "Section II (Primary Analytical Framework): the %tu macro, kept verbatim, estimates each county's current homestead-exemption take-up rate by cross-joining a census senior-homeowner estimate against a per-county exempt-parcel count from the FDOR roll (WHERE exmpt_01 is not null and ne 0), then rescales the ratio to a 92% statewide average per the (.92/.8742) constant cited to Ihlanfeldt & Rodgers (2022). Original read taxco._&co and an imported ACS Census table across 67 counties; this bundle substitutes a 2-row inline census table and two small inline parcel extracts (taxco11/taxco12) over a 2-county %do loop, and the captured take-up ratios (0.000125 / 0.000204) were hand-verified against the exempt-parcel counts and scaling constant."
+}

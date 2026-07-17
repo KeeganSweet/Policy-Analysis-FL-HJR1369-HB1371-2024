@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_fdor_import_countysplit",
+  "source_file": "FL HJR1369 2024 Policy Analysis.sas",
+  "source_blob_sha": "cc40cccfc9aecf21fd6926853ccfedc4af89b6a4",
+  "source_commit": "402f35999e59e10b540975413610f3806ce0a790",
+  "notes": "Section I (FDOR Database Import): the %append and %countyloop macros, kept verbatim in structure, append per-county FDOR tax-roll extracts into one statewide table (fdor) then split it back out by co_no into per-county work tables via a %do loop of DATA-step subsets. Original drove this from %massimport, which piped a Windows 'dir /b' directory listing into ~67 fixed-layout delimited files with a ~150-column INPUT statement; this bundle keeps the same delimited INPUT style (dsd firstobs) but reduces the column list to what Sections II-IV actually consume (co_no, parcel_id, dor_uc, tv_nsd, tv_sd, exmpt_01) across two small inline county extracts (_11/_12) in place of the directory pipe and full FDOR layout."
+}
