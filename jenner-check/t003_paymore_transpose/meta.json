@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_paymore_transpose",
+  "source_file": "FL HJR1369 2024 Policy Analysis.sas",
+  "source_blob_sha": "cc40cccfc9aecf21fd6926853ccfedc4af89b6a4",
+  "source_commit": "402f35999e59e10b540975413610f3806ce0a790",
+  "notes": "Section IV (Appendices): the %paymore macro counts, per county, residential parcels (dor_uc 1-2/4-5/8-9) whose hybrid post-policy levy exceeds their current levy, via a WHERE filter on scalar-SUM levy/newlevy expressions joined against a county rate table; the result is merged into a homeowner ratio and pivoted wide with PROC TRANSPOSE (id=county name), matching the source's hybridtx output. Original read taxco._&co and the mt rate table (itself assembled from imported Excel master tables) via libnames across 67 counties; this bundle inlines two small mock parcel tables (taxco11/taxco12) and a two-row mt table with the same columns (a, b, ac, ad, ag, ah) over a 2-county %do loop. The captured run shows 0% paying more for both counties, which is the mathematically correct result of this macro given a per-parcel $100k exemption plus a rate cut (post-policy levy cannot exceed pre-policy levy under those conditions) -- not a broken bundle, a faithful run of the real logic."
+}

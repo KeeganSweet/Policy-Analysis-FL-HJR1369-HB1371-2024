@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-07-17T12:50:00Z",
+  "_captured_run_id": "r_a67ebe135e99492591b59b196571fbc1",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote mtr (3 rows, 6 columns).",
+    "NOTE: PROC REPORT output 3 observations with 6 variables.",
+    "NOTE: PROC REPORT elapsed:"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

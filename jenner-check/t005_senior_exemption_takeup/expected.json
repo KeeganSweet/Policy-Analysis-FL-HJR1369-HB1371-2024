@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-07-17T12:45:00Z",
+  "_captured_run_id": "r_6d25de25a1434f3fbbf6b26f01c80f1d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table tu11 created.",
+    "NOTE: Table tu12 created.",
+    "NOTE: Wrote tu (2 rows, 4 columns).",
+    "NOTE: PROC PRINT completed: 2 observations printed, 4 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

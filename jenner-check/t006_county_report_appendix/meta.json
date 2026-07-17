@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_county_report_appendix",
+  "source_file": "FL HJR1369 2024 Policy Analysis.sas",
+  "source_blob_sha": "cc40cccfc9aecf21fd6926853ccfedc4af89b6a4",
+  "source_commit": "402f35999e59e10b540975413610f3806ce0a790",
+  "notes": "Section IV (Appendices): the Appendix E 'County Homeowner Statistics' PROC REPORT, kept unchanged -- same columns/labels/styled title (Times New Roman header and column styles, boxed rules, an ODS ESCAPECHAR-driven inline-style title string). Original read its input (mtr) from a chain of Excel-imported master tables merged together, and wrote the report to a Windows PDF path via ODS PDF; this bundle substitutes a 3-row inline mock of mtr with the same six columns the report prints (b/e/f/g/p/h) and drops the ODS PDF destination so the report renders to the default listing in this environment."
+}
